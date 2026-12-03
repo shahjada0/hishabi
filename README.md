@@ -67,16 +67,6 @@ Then open http://localhost:10000.
 - Logos: drawn using the Bangla letter হ (outline from Noto Sans Bengali).
 - Planned for the build phase (not used yet): Google Gemini (`gemini-3.5-flash-lite`) to read khata pages and Bangla speech, and an SMS gateway. The API key will be a server environment variable, never in this repository.
 
-## Photo credits
-
-Photos are cropped and stay under their own licenses, separate from this repository's MIT license.
-
-| Photo | Author | License | Used in |
-|---|---|---|---|
-| [Bangladeshi grocery shop in Zinjira, Keraniganj](https://commons.wikimedia.org/wiki/File:Bangladeshi_grocery_shop_in_Zinjira,_Keraniganj.jpg) | Marufish | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) | PDF, film |
-| [Shopping 3](https://commons.wikimedia.org/wiki/File:Shopping_3.jpg) | 5h4m6u | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | PDF, film |
-| [Shopkeeper attending counter at Khulna market](https://commons.wikimedia.org/wiki/File:Shopkeeper_attending_counter_at_Khulna_market.jpg) | TanvirSdq | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | Film |
-
 ## Privacy
 
 The prototype stores nothing about real people. The only thing kept in the browser is the chosen language. In the real product, customer data will be collected with consent and kept to the minimum needed.
