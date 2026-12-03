@@ -1,0 +1,9 @@
+# Render Blueprint: builds the Dockerfile and serves the prototype on the free plan.
+services:
+  - type: web
+    name: hishabi
+    runtime: docker
+    plan: free
+    region: singapore
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /
