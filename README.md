@@ -1,6 +1,5 @@
 # Hishabi
-
-<img src="assets/logo-mark.svg" width="96" alt="Hishabi logo"> <img src="assets/team-emblem.svg" width="96" alt="Team Hishabi emblem">
+<img src="assets/team-emblem.svg" width="96" alt="Team Hishabi emblem">
 
 **Keep your paper khata. We turn it into collected money.**
 
@@ -16,14 +15,6 @@ This repository currently contains only the static front-end mockup and document
 - All data is hard-coded sample data with fictional names.
 - **There is no backend, database, AI model or SMS sending.** The "AI" results are hard-coded to demonstrate the intended screens.
 - Backend, database and AI code will be added from 11 December 2026, during the build phase.
-
-Live prototype: _add your deployed URL here_
-
-## Deploy to Render
-
-[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/YOUR-ACCOUNT/hishabi)
-
-The button reads [`render.yaml`](render.yaml), builds the [`Dockerfile`](Dockerfile) and serves the prototype on Render's free plan. No environment variables are needed. The repository must be public, and `YOUR-ACCOUNT/hishabi` in the link above must be this repository's address.
 
 ## What the prototype shows
 
@@ -72,11 +63,8 @@ Then open http://localhost:10000.
 | `docs/photos/` | Photos used in the PDF (see credits below) |
 
 ## AI and third-party tools
-
-- The prototype code and documents were drafted with the help of Claude (Anthropic) and then reviewed by the team.
-- The 3-minute film was made with AI: Claude wrote the code that draws it and the script, ElevenLabs (`eleven_multilingual_v2`) generated the narration, and the music and sound effects are synthesized in Python. The end card and the video description say so.
 - Fonts: Inter and Noto Sans Bengali from Google Fonts; Bricolage Grotesque, Instrument Sans, Instrument Serif and Tiro Bangla in the idea document. All SIL Open Font License.
-- Logos: drawn in code with AI assistance, from the Bangla letter হ (outline from Noto Sans Bengali).
+- Logos: drawn using the Bangla letter হ (outline from Noto Sans Bengali).
 - Planned for the build phase (not used yet): Google Gemini (`gemini-3.5-flash-lite`) to read khata pages and Bangla speech, and an SMS gateway. The API key will be a server environment variable, never in this repository.
 
 ## Photo credits
