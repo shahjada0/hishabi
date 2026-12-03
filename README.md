@@ -63,9 +63,12 @@ Then open http://localhost:10000.
 | `docs/photos/` | Photos used in the PDF (see credits below) |
 
 ## AI and third-party tools
+
+- The prototype code and documents were drafted with the help of Claude (Anthropic) and then reviewed by the team.
+- The 3-minute film was made with AI: Claude wrote the code that draws it and the script, ElevenLabs (`eleven_multilingual_v2`) generated the narration, and the music and sound effects are synthesized in Python. The end card and the video description say so.
 - Fonts: Inter and Noto Sans Bengali from Google Fonts; Bricolage Grotesque, Instrument Sans, Instrument Serif and Tiro Bangla in the idea document. All SIL Open Font License.
-- Logos: drawn using the Bangla letter হ (outline from Noto Sans Bengali).
-- Planned for the build phase (not used yet): Google Gemini (`gemini-3.5-flash-lite`) to read khata pages and Bangla speech, and an SMS gateway. The API key will be a server environment variable, never in this repository.
+- Logos: drawn in code with AI assistance, from the Bangla letter হ (outline from Noto Sans Bengali).
+- Planned for the build phase (not used yet): Google Gemini (`gemini-3.5-flash-lite`) to read khata pages and Bangla speech, and an SMS gateway. The API key will be a server environment variable, never in this r
 
 ## Privacy
 
